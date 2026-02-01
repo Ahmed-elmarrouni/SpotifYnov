@@ -120,17 +120,21 @@ node redis_test.js
 
 ## 4. Difficultés et Solutions
 
-### 1. Créer des données cohérentes (Neo4j)
+### 1. Problème de synchronisation (Redis)
 
-- **Problème :** C'était difficile de créer un graphe social réaliste (amis et écoutes) avec des scripts aléatoires.
-- **Solution :** J'ai écrit le fichier `neo4j_insert.cypher` **manuellement**. J'ai défini moi-même qui suit qui pour être sûr d'avoir assez de relations (60+ follows et 200+ écoutes) pour l'examen.
+- **Problème :** Node.js est asynchrone. Mon script de test s'arrêtait trop vite. Le programme essayait de lire les données avant de les écrire dans Redis. J'avais donc des résultats vides.
+- **Solution :** J'ai utilisé `async/await`. Cela force le programme à attendre la réponse de la base de données à chaque étape.
 
-### 2. Filtrer les données (Cassandra)
+### 2. Graphe déconnecté (Neo4j)
 
-- **Problème :** Cassandra n'aime pas filtrer par "device" (mobile/desktop) si ce n'est pas dans la clé primaire.
-- **Solution :** J'ai utilisé `ALLOW FILTERING` pour que la requête fonctionne pour l'examen. En production, il faudrait créer une autre table spécifique.
+- **Problème :** Au début, j'ai utilisé des données aléatoires. Mais les utilisateurs n'étaient pas connectés entre eux. La requête "Plus court chemin" ne marchait pas car il n'y avait pas de chemin.
+- **Solution :** J'ai créé les relations manuellement dans le fichier d'insertion. Maintenant, tout le monde suit les utilisateurs 1, 2 et 3. Je suis sûr que les algorithmes fonctionnent pour l'examen.
 
-### 3. Le code Asynchrone (Redis)
+### 3. Filtres impossibles (Cassandra)
 
-- **Problème :** Connecter Node.js à Redis demande de bien gérer les actions qui prennent du temps (async).
-- **Solution :** J'ai utilisé `async/await` dans mon code JavaScript (`redis_test.js`). Cela rend le code plus facile à lire et à comprendre, étape par étape.
+- **Problème :** Je voulais filtrer l'historique par type d'appareil (`device_type`). Cassandra a refusé car ce n'est pas une clé primaire.
+- **Solution :** Pour l'examen, j'ai ajouté `ALLOW FILTERING` dans la requête. J'ai appris qu'en entreprise, il faut créer une table spéciale pour chaque type de recherche.
+
+### Apprentissages clés
+
+J'ai compris que le NoSQL est très différent du SQL. Il faut réfléchir à **comment on va lire** les données avant de créer les tables (surtout avec Cassandra et Redis).
