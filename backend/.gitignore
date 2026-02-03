@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Sensitive data)
+.env
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS files
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
