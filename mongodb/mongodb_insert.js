@@ -25,12 +25,12 @@ db.artistes.insertMany([
         "stats": 500000
     },
     {
-        "name": "Jinan Elmerrouni",
-        "country": "Denmark",
+        "name": "Xaartjee",
+        "country": "Netherlands",
         "genres": ["Pop", "R&B"],
         "bio": "Voix douce et mélodies envoûtantes.",
         "formation_year": NumberInt(2023),
-        "members": [{ "name": "Jinan Elmerrouni" }],
+        "members": [{ "name": "Xaartjee" }],
         "social_media": { "instagram": "jinan_elmerrouni" },
         "stats": 650000
     }
@@ -64,7 +64,7 @@ db.albums.insertMany([
     },
     {
         "title": "Copenhagen Nights",
-        "artist": "Jinan Elmerrouni",
+        "artist": "Xaartjee",
         "release_date": new Date("2023-12-05"),
         "total_duration": NumberInt(2800),
         "label": "Nordic Sound",
@@ -106,7 +106,7 @@ db.playlists.insertMany([
     {
         "name": "Copenhill Vibes",
         "description": "Relaxing sunday.",
-        "creator": "Jinan Elmerrouni",
+        "creator": "Xaartjee",
         "visibility": "Private",
         "created_at": new Date("2025-01-05"),
         "updated_at": new Date("2025-01-05"),

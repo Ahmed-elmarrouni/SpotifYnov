@@ -63,7 +63,7 @@ const Dashboard = () => {
                             <tr>
                                 <td>#3</td>
                                 <td>Snow</td>
-                                <td>Jinan Elmerrouni</td>
+                                <td>Xaartjee</td>
                                 <td>856</td>
                             </tr>
                         </tbody>

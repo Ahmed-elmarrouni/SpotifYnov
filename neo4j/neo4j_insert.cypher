@@ -20,16 +20,16 @@ CREATE (:User {id: "user-8", username: "Tarik_8", country: "Morocco", premium: f
 CREATE (:User {id: "user-9", username: "Lina_9", country: "Morocco", premium: false, joined_at: datetime()})    ;
 CREATE (:User {id: "user-10", username: "Mehdi_10", country: "Morocco", premium: true, joined_at: datetime()})  ;
 
-CREATE (:User {id: "user-11", username: "Lars_11", country: "Denmark", premium: false, joined_at: datetime()})  ;
-CREATE (:User {id: "user-12", username: "Mette_12", country: "Denmark", premium: true, joined_at: datetime()})  ;
-CREATE (:User {id: "user-13", username: "Soren_13", country: "Denmark", premium: false, joined_at: datetime()}) ;
-CREATE (:User {id: "user-14", username: "Hanne_14", country: "Denmark", premium: false, joined_at: datetime()}) ;
-CREATE (:User {id: "user-15", username: "Jens_15", country: "Denmark", premium: true, joined_at: datetime()})   ;
-CREATE (:User {id: "user-16", username: "Anna_16", country: "Denmark", premium: false, joined_at: datetime()})  ;
-CREATE (:User {id: "user-17", username: "Niels_17", country: "Denmark", premium: false, joined_at: datetime()}) ;
-CREATE (:User {id: "user-18", username: "Eva_18", country: "Denmark", premium: true, joined_at: datetime()})    ;
-CREATE (:User {id: "user-19", username: "Mads_19", country: "Denmark", premium: false, joined_at: datetime()})  ;
-CREATE (:User {id: "user-20", username: "Ida_20", country: "Denmark", premium: false, joined_at: datetime()})   ;
+CREATE (:User {id: "user-11", username: "Lars_11", country: "Netherlands", premium: false, joined_at: datetime()})  ;
+CREATE (:User {id: "user-12", username: "Mette_12", country: "Netherlands", premium: true, joined_at: datetime()})  ;
+CREATE (:User {id: "user-13", username: "Soren_13", country: "Netherlands", premium: false, joined_at: datetime()}) ;
+CREATE (:User {id: "user-14", username: "Hanne_14", country: "Netherlands", premium: false, joined_at: datetime()}) ;
+CREATE (:User {id: "user-15", username: "Jens_15", country: "Netherlands", premium: true, joined_at: datetime()})   ;
+CREATE (:User {id: "user-16", username: "Anna_16", country: "Netherlands", premium: false, joined_at: datetime()})  ;
+CREATE (:User {id: "user-17", username: "Niels_17", country: "Netherlands", premium: false, joined_at: datetime()}) ;
+CREATE (:User {id: "user-18", username: "Eva_18", country: "Netherlands", premium: true, joined_at: datetime()})    ;
+CREATE (:User {id: "user-19", username: "Mads_19", country: "Netherlands", premium: false, joined_at: datetime()})  ;
+CREATE (:User {id: "user-20", username: "Ida_20", country: "Netherlands", premium: false, joined_at: datetime()})   ;
 
 // 02. Create 50 Tracks (using range to generate data)
 CREATE (:Track {isrc: "ISRC-1", title: "Sunset Vibes", duration: 180, artist: "Ahmed El Marrouni"});

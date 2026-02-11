@@ -5,7 +5,7 @@ const Catalogue = () => {
     const albums = [
         { id: 1, title: "Tetouan Vibes", artist: "Ahmed El Marrouni", year: 2024 },
         { id: 2, title: "Casablanca Drill", artist: "Hamza Assad", year: 2023 },
-        { id: 3, title: "Copenhagen Nights", artist: "Jinan Elmerrouni", year: 2023 },
+        { id: 3, title: "Copenhagen Nights", artist: "Xaartjee", year: 2023 },
     ];
 
     return (
